@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06110c">
+  <title>Quiz Arena · Self-tests</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="questions.js"></script>
+  <script defer src="logic.js"></script>
+  <script defer src="tests-runner.js"></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">Q<span>6</span></span><span class="brand-copy"><strong>QUIZ ARENA</strong><small>SELF-TESTS / LOGIC.JS</small></span></a><a class="connection-pill" href="index.html">← BACK TO GAME</a></header>
+  <main class="layout tests-layout">
+    <section class="main-column">
+      <section class="intro panel"><div class="intro-copy"><p class="eyebrow"><span class="pulse-dot"></span> AUTOMATED CHECKS <span class="muted">/ 001</span></p><h1>LOGIC<br><em>CHECK</em></h1><p class="intro-text">Eight self-tests for the game rules in logic.js. No database or login is required.</p><div class="intro-tags"><span>PURE FUNCTIONS</span><span>NO API KEY</span><span>GROUP 06</span></div></div><div class="intro-orbit" aria-hidden="true"><div class="orbit-ring orbit-ring-one"></div><div class="orbit-ring orbit-ring-two"></div><div class="orbit-center"><span>TESTS</span><strong>08</strong><span>RUN NOW</span></div><i class="orbit-dot orbit-dot-a"></i><i class="orbit-dot orbit-dot-b"></i></div><div class="intro-bottom"><span>VERIFY / REPEAT / LEARN</span><span>LOGIC.JS <i></i></span></div></section>
+      <section class="play-card panel" aria-labelledby="tests-title"><div class="section-head"><div><p class="eyebrow">TEST RUNNER / CLIENT-SIDE</p><h2 id="tests-title">Rule checks</h2></div><span class="section-code" id="test-count">08 CASES</span></div><div class="notice" id="test-summary" role="status" aria-live="polite"><span class="notice-mark">…</span><span>Running self-tests…</span></div><ol class="test-list" id="test-list"></ol><button class="primary-button" id="run-tests" type="button"><span>Run again</span><span aria-hidden="true">↻</span></button></section>
+    </section>
+    <aside class="side-column"><section class="mission-panel panel"><div class="mission-top"><span class="eyebrow">WHAT IS CHECKED</span><span class="mission-mark">A·S</span></div><h2>Rules stay<br><em>testable.</em></h2><p>Scoring, streak bonuses, random question order, input validation, and progress math are pure functions separate from the page code.</p><div class="mission-divider"></div><div class="mission-credit"><span>AUTHOR</span><strong>Azhar Sulaimanova</strong></div></section><section class="database-note panel"><span class="database-icon">⌘</span><div><strong>TEST MODE / NO DATABASE</strong><p>These checks run locally in your browser with the bundled sample questions.</p></div></section></aside>
+  </main>
+  <footer class="site-footer"><span>QUIZ ARENA <i>/</i> LOGIC TESTS</span><span>BUILT BY AZHAR SULAIMANOVA</span><a href="index.html">BACK TO QUIZ ↗</a></footer>
+</body>
+</html>
