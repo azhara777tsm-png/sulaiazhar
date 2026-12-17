@@ -1,0 +1,27 @@
+// Local fallback deck used before Supabase is configured or when it is offline.
+window.QuizQuestionBank = Object.freeze([
+  { id: "careful", prompt: "What does ‘careful’ mean?", options: ["Осторожный", "Скучный", "Голодный", "Громкий"], correct_index: 0, explanation: "Careful means taking care to avoid danger or mistakes." },
+  { id: "improve", prompt: "Choose the meaning of ‘improve’." , options: ["Забывать", "Улучшать", "Делиться", "Сравнивать"], correct_index: 1, explanation: "To improve is to make something better." },
+  { id: "honest", prompt: "An ‘honest’ person is…", options: ["Ленивый", "Честный", "Сонный", "Вежливый"], correct_index: 1, explanation: "Honest means truthful and sincere." },
+  { id: "journey", prompt: "What is a ‘journey’?", options: ["Путешествие", "Встреча", "Решение", "Соревнование"], correct_index: 0, explanation: "A journey is travel from one place to another." },
+  { id: "crowded", prompt: "The room is ‘crowded’. It is…", options: ["Пустая", "Тёмная", "Переполненная", "Уютная"], correct_index: 2, explanation: "Crowded means full of people or things." },
+  { id: "choose", prompt: "What does ‘choose’ mean?", options: ["Выбирать", "Объяснять", "Обещать", "Продолжать"], correct_index: 0, explanation: "To choose is to decide which thing you want." },
+  { id: "silent", prompt: "A ‘silent’ place is…", options: ["Тихое", "Опасное", "Дорогое", "Чужое"], correct_index: 0, explanation: "Silent means making little or no sound." },
+  { id: "borrow", prompt: "If you ‘borrow’ a book, you…", options: ["Покупаете её навсегда", "Берёте её на время", "Теряете её", "Читаете вслух"], correct_index: 1, explanation: "To borrow means to take something temporarily and return it." },
+  { id: "discover", prompt: "Choose the meaning of ‘discover’." , options: ["Обнаружить", "Закрыть", "Запомнить", "Обменять"], correct_index: 0, explanation: "To discover is to find or learn something for the first time." },
+  { id: "enough", prompt: "‘Enough’ means…", options: ["Слишком мало", "Достаточно", "Снова", "Вместе"], correct_index: 1, explanation: "Enough means as much or as many as needed." },
+  { id: "avoid", prompt: "What does ‘avoid’ mean?", options: ["Избегать", "Приглашать", "Собирать", "Соглашаться"], correct_index: 0, explanation: "To avoid something is to stay away from it." },
+  { id: "promise", prompt: "If you ‘promise’ to help, you…", options: ["Отказываетесь", "Обещаете помочь", "Забываете о помощи", "Просите помощи"], correct_index: 1, explanation: "A promise is a statement that you will do something." },
+  { id: "ancient", prompt: "An ‘ancient’ building is…", options: ["Современное", "Древнее", "Высокое", "Хрупкое"], correct_index: 1, explanation: "Ancient means belonging to a very distant past." },
+  { id: "surface", prompt: "The ‘surface’ of a lake is…", options: ["Дно", "Берег", "Поверхность", "Течение"], correct_index: 2, explanation: "A surface is the outside or top layer of something." },
+  { id: "quickly", prompt: "Choose the meaning of ‘quickly’." , options: ["Тихо", "Быстро", "Аккуратно", "Редко"], correct_index: 1, explanation: "Quickly means at a fast speed." },
+  { id: "purpose", prompt: "What is a ‘purpose’?", options: ["Цель", "Привычка", "Спор", "Место"], correct_index: 0, explanation: "A purpose is the reason for doing something." },
+  { id: "increase", prompt: "If prices ‘increase’, they…", options: ["Снижаются", "Остаются", "Растут", "Исчезают"], correct_index: 2, explanation: "To increase means to become greater in amount or size." },
+  { id: "perhaps", prompt: "‘Perhaps’ is closest in meaning to…", options: ["Возможно", "Обязательно", "Никогда", "Немедленно"], correct_index: 0, explanation: "Perhaps means possibly; it is not certain." },
+  { id: "behave", prompt: "What does ‘behave’ mean?", options: ["Вести себя", "Переезжать", "Рассматривать", "Прятаться"], correct_index: 0, explanation: "To behave is to act or conduct yourself in a particular way." },
+  { id: "weather", prompt: "The ‘weather’ tells us about…", options: ["Погоду", "Расписание", "Новости", "Одежду"], correct_index: 0, explanation: "Weather describes the conditions outside, such as rain or sunshine." },
+  { id: "instead", prompt: "Choose the meaning of ‘instead’." , options: ["Вместо этого", "С самого начала", "До сих пор", "Например"], correct_index: 0, explanation: "Instead means as an alternative or replacement." },
+  { id: "repair", prompt: "To ‘repair’ a bicycle means to…", options: ["Сломать её", "Починить её", "Продать её", "Покрасить её"], correct_index: 1, explanation: "To repair means to fix something that is damaged." },
+  { id: "although", prompt: "‘Although’ connects ideas like…", options: ["Потому что", "Хотя", "Поэтому", "Кроме того"], correct_index: 1, explanation: "Although introduces a contrast: ‘Although it was cold, we went out.’" },
+  { id: "careless", prompt: "The opposite of ‘careful’ is…", options: ["Внимательный", "Осторожный", "Небрежный", "Терпеливый"], correct_index: 2, explanation: "Careless means not paying enough attention." }
+]);
