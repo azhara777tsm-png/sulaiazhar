@@ -63,7 +63,7 @@
     if (!topScores.length) {
       const empty = document.createElement("li");
       empty.className = "leader-empty";
-      empty.textContent = "No scores yet — be the first.";
+      empty.textContent = "No paws on the board yet — be first.";
       dom.leaderboard.append(empty);
       return;
     }
@@ -112,10 +112,10 @@
       state.scores = sortScores(getLocalScores());
       setConnection("DEMO MODE", "demo");
       dom.databaseTitle.textContent = "DEMO DATABASE / LOCAL";
-      dom.databaseCopy.textContent = "Questions use a built-in deck. Scores save in this browser until Supabase is connected.";
+      dom.databaseCopy.textContent = "The 64-word cat-themed deck is ready. Scores stay in this browser until Supabase is connected.";
       dom.leaderSource.textContent = "THIS BROWSER / LOCAL";
       renderLeaderboard();
-      setNotice("success", "Demo mode is ready. Add the Supabase URL and public anon key in config.js to enable cloud scores.");
+      setNotice("success", "The 64-word den is open. Add the Supabase URL and public anon key in config.js to turn on cloud scores.");
       return;
     }
 
@@ -131,8 +131,8 @@
       state.source = "supabase";
       setConnection("SUPABASE LIVE", "live");
       dom.databaseTitle.textContent = "SUPABASE / CONNECTED";
-      dom.databaseCopy.textContent = `${validQuestions.length} vocabulary questions and top scores load from the project database.`;
-      setNotice("success", "Supabase is connected. The question order is reshuffled every time a new game starts.");
+      dom.databaseCopy.textContent = `${validQuestions.length} vocabulary words and top scores load from the project database.`;
+      setNotice("success", `Supabase is connected. Eight words are shuffled from the ${validQuestions.length}-word deck for each new game.`);
       await loadLeaderboard();
     } catch (error) {
       console.error("Supabase setup failed; using the local deck.", error);
@@ -142,7 +142,7 @@
       state.scores = sortScores(getLocalScores());
       setConnection("LOCAL FALLBACK", "error");
       dom.databaseTitle.textContent = "LOCAL FALLBACK / OFFLINE";
-      dom.databaseCopy.textContent = "Cloud data could not be reached. This round still works; new scores save locally.";
+      dom.databaseCopy.textContent = "Cloud data could not be reached. The 64-word cat deck still works, and new scores save locally.";
       dom.leaderSource.textContent = "THIS BROWSER / LOCAL";
       renderLeaderboard();
       setNotice("error", `Could not load Supabase data: ${error.message || "connection error"}. Using the built-in question deck.`);
@@ -196,7 +196,7 @@
     dom.nextButton.hidden = true;
     dom.questionCount.textContent = `QUESTION ${String(state.index + 1).padStart(2, "0")} / 08`;
     dom.scoreDisplay.textContent = `SCORE ${String(state.score).padStart(3, "0")}`;
-    dom.questionTopic.textContent = `VOCABULARY / ${String(state.index + 1).padStart(2, "0")}`;
+    dom.questionTopic.textContent = `MEOW VOCAB / ${String(state.index + 1).padStart(2, "0")}`;
     dom.questionText.textContent = question.prompt;
     dom.progress.style.width = `${(state.index / 8) * 100}%`;
     dom.progressTrack.setAttribute("aria-valuenow", String(state.index));
@@ -297,8 +297,8 @@
     stopTimer();
     dom.gamePanel.hidden = true;
     dom.resultPanel.hidden = false;
-    dom.resultTitle.textContent = state.score >= 70 ? "Vocabulary master." : state.score >= 40 ? "Round cleared." : "Good first run.";
-    dom.resultCopy.textContent = `${state.player}, your questions were shuffled for this session. Play another round to meet a new sequence of words.`;
+    dom.resultTitle.textContent = state.score >= 70 ? "Top cat!" : state.score >= 40 ? "Good paws!" : "First purr.";
+    dom.resultCopy.textContent = `${state.player}, your eight words were shuffled from the 64-word den. Play again to meet a new mix of curious cat words and everyday English.`;
     dom.finalScore.textContent = String(state.score).padStart(3, "0");
     dom.finalStreak.textContent = String(state.bestStreak).padStart(2, "0");
     dom.finalAccuracy.textContent = `${QuizLogic.accuracy(state.correctAnswers, 8)}%`;

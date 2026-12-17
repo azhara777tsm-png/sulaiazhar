@@ -19,7 +19,17 @@
     if (!Number.isInteger(count) || count < 1) throw new RangeError("count must be a positive integer");
     const valid = questions.filter(isValidQuestion);
     if (valid.length < count) throw new RangeError(`At least ${count} valid questions are required`);
-    return shuffle(valid, random).slice(0, count).map(question => ({ ...question, options: [...question.options] }));
+    return shuffle(valid, random).slice(0, count).map(question => {
+      const shuffledOptions = shuffle(
+        question.options.map((text, index) => ({ text, index })),
+        random
+      );
+      return {
+        ...question,
+        options: shuffledOptions.map(option => option.text),
+        correct_index: shuffledOptions.findIndex(option => option.index === Number(question.correct_index))
+      };
+    });
   }
 
   function isValidQuestion(question) {
