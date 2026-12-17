@@ -12,7 +12,7 @@ An English-vocabulary quiz made for **Final Exam Part 2** by **Azhar Sulaimanova
 | Data topic | 64 English vocabulary words, including cat vocabulary |
 | Special rule | Shuffle 8 questions and their answer choices from the 64-word deck every game |
 | Repository | https://github.com/azhara777tsm-png/sulaiazhar |
-| Live app | Pending GitHub Pages setup |
+| Live app | [Quiz Arena](https://azhara777tsm-png.github.io/sulaiazhar/) |
 
 ## Run locally
 
@@ -48,9 +48,8 @@ If the database is not configured or unreachable, the game shows a clear status 
 The files are plain HTML, CSS and JavaScript, so no build command is needed.
 
 1. Push the project files to the `main` branch of the public repository above.
-2. In GitHub, open **Settings → Pages**.
-3. Choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. Wait for the Pages build. Put the exact published URL in the Student card above and verify it in a private browser window.
+2. GitHub Pages is enabled for `main` and `/ (root)`.
+3. The published site is available at <https://azhara777tsm-png.github.io/sulaiazhar/>.
 
 The exam asks for at least eight real commits, one after each working step. Keep each commit focused on a completed change. The teacher's minute-60 change request is not included yet; when it arrives, implement it and begin that commit message with `CHANGE:`.
 
